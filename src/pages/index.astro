@@ -1,11 +1,151 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import "../style/global.css";
 ---
 
 <Layout>
-	<Welcome />
+  <main class="min-h-screen flex items-center justify-center bg-white">
+    <div class="w-[320px] max-w-sm h-[520px] rounded-2xl bg-[#3D3D3D] p-6 px-4 text-white shadow-2xl">
+      <h1 class="mb-6  text-2xl font-bold">Calculator</h1>
+
+      <input
+        id="display"
+        readonly
+        type="text"
+        class="mb-6 w-[288px] h-[110px] rounded-lg border-b-2 border-white bg-[#2D2D2D] px-4 py-4 text-right text-3xl text-white outline-none"
+        placeholder="0"
+      />
+
+      <div class="grid grid-cols-4 gap-3 ">
+        <button data-value="7" class="calc-btn  border border-2px rounded-xl  bg-[#1E1E1E] shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]
+">
+          7
+        </button>
+        <button data-value="8" class="calc-btn   border border-2px rounded-xl bg-[#1E1E1E] shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]
+ ">
+          8
+        </button>
+        <button data-value="9" class="calc-btn rounded-xl  border border-2px  bg-[#1E1E1E] shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]
+">
+          9
+        </button>
+        <button data-value="/" class="calc-btn rounded-xl  border border-2px bg-[#1E1E1E] shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          /
+        </button>
+
+        <button data-value="4" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]
+">
+          4
+        </button>
+        <button data-value="5" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          5
+        </button>
+        <button data-value="6" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          6
+        </button>
+        <button data-value="*" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          ×
+        </button>
+
+        <button data-value="1" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px  shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          1
+        </button>
+        <button data-value="2" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px ]">
+          2
+        </button>
+        <button data-value="3" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          3
+        </button>
+        <button data-value="-" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          -
+        </button>
+
+        <button data-value="0" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+ w-[62px] h-[62px]">
+          0
+        </button>
+        <button data-action="clear" class="calc-btn rounded-xl bg-gradient-to-b from-[#3B82F6] to-[#2563EB] border-2 border-[#5CE1E6]
+ text-[#E06C65] ">
+          C
+        </button>
+        <button data-action="calculate" class="calc-btn rounded-xl  bg-teal-500 text-white">
+          =
+        </button>
+        <button data-value="+" class="calc-btn rounded-xl bg-[#1E1E1E] border border-2px shadow-[4px_4px_10px_#121212,-4px_-4px_10px_#343434,inset_1px_1px_1px_rgba(255,255,255,0.08)]
+">
+          +
+        </button>
+      </div>
+    </div>
+  </main>
 </Layout>
+
+<script>
+  const display = document.getElementById("display");
+
+  // Number aur operator buttons select karo
+  const buttons = document.querySelectorAll("[data-value]");
+
+  // Har button par click event lagao
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      appendValue(button.dataset.value);
+    });
+  });
+
+  // Display mein value add karo
+  function appendValue(value) {
+    if (display.value === "Error") {
+      display.value = "";
+    }
+
+    display.value += value;
+  }
+
+  // Clear function
+  const clearButton = document.querySelector('[data-action="clear"]');
+
+  clearButton.addEventListener("click", () => {
+    display.value = "";
+  });
+
+  // Calculate function
+  const equalButton = document.querySelector('[data-action="calculate"]');
+
+  equalButton.addEventListener("click", calculate);
+
+  function calculate() {
+    try {
+      const expression = display.value;
+
+      if (!expression) return;
+
+      // Sirf mathematical characters allow honge
+      if (!/^[0-9+\-*/().\s]+$/.test(expression)) {
+        throw new Error("Invalid expression");
+      }
+
+      const result = Function('"use strict"; return (' + expression + ")")();
+
+      if (!Number.isFinite(result)) {
+        throw new Error("Invalid result");
+      }
+
+      display.value = result;
+    } catch {
+      display.value = "Error";
+    }
+  }
+</script>

@@ -1,0 +1,42 @@
+<section class="bg-black text-white px-12 py-12 h-24">
+    <h1 class="text-2xl font-bold">Hello</h1>
+</section>
+
+
+<div class="bg-indigo-700 h-100 w-100 px-12 text-white">
+    
+    <h1 class="text-2xl font-bold">Calculator</h1>
+
+    <input id="display" readonly type="text" class="bg-indigo-700 text-white border-b-2 border-white w-full py-2 px-4 mb-4" placeholder="Enter a number" />
+
+    <div class=" flex flex-col justify-between items-center gap-4">
+        <div class="flex flex-row gap-4">
+            <button id="btn1" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('1')">1</button>
+            <button id="btn2" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('2')">2</button>
+            <button id="btn3" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('3')">3</button>
+            <button id="btnPlus" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('+')">+</button>
+
+        </div>
+        <div class="flex flex-row gap-4">
+            <button id="btn4" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('4')">4</button>
+            <button id="btn5" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('5')">5</button>
+            <button id="btn6" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('6')">6</button>
+            <button id="btnMinus" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('-')">-</button>
+
+        </div>
+        <div class="flex flex-row gap-4">
+            <button id="btn7" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('7')">7</button>
+            <button id="btn8" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('8')">8</button>
+            <button id="btn9" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('9')">9</button>
+            <button id="btnmultiply " class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('*')">x</button>
+
+        </div>
+        <div class="flex flex-row gap-4">
+                <button id="btn0" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('0')">0</button>
+                <button id="btnClear" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="clearDisplay()">C</button>
+                <button id="btnEquals" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="calculate()">=</button>
+                <button id="btnDivide" class="bg-white text-indigo-700 py-2 px-4 rounded" onclick="appendValue('/')">/</button>
+        </div>                                                  
+    </div>
+
+</div>
